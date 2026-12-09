@@ -53,6 +53,7 @@ GitHub Actions настроен в `.github/workflows/ci.yml` на push в `deve
 Docker Compose с Selenoid от 09.12.2026: **3 passed**, 17 с.
 Используется Google Chrome 158.0.8127.88 из многоархитектурного образа
 `selenium/standalone-chrome:4.54.0-20261124`.
-GitHub Actions ещё не запускался; скриншот успешного пайплайна
-будет добавлен после публикации и успешного запуска на GitHub.
+GitHub Actions от 09.12.2026: **успешный запуск**.
+[Пайплайн](https://github.com/UrchinCat2016/Sprint_9/actions/runs/48239523630).
+Скриншот: `screenshots/pipeline.jpg`.
 Рабочая ветка: `develop`.
