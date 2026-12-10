@@ -1,0 +1,8 @@
+BASE_URL = "https://foodgram-frontend-1.foodgram.education-services.ru"
+API_URL = "https://foodgram-backend-1.foodgram.education-services.ru/api"
+SIGN_IN_PATH = "/signin"
+RECIPES_PATH = "/recipes"
+USERS_URL = f"{API_URL}/users/"
+TOKEN_LOGIN_URL = f"{API_URL}/auth/token/login/"
+TOKEN_LOGOUT_URL = f"{API_URL}/auth/token/logout/"
+API_RECIPES_URL = f"{API_URL}/recipes/"

@@ -1,0 +1,16 @@
+{
+  "chrome": {
+    "default": "158.0.8127.88",
+    "versions": {
+      "158.0.8127.88": {
+        "image": "selenium/standalone-chrome:4.54.0-20261124",
+        "port": "4444",
+        "path": "/",
+        "shmSize": 2147483648,
+        "env": [
+          "SE_NODE_BROWSER_VERSION=158.0.8127.88"
+        ]
+      }
+    }
+  }
+}

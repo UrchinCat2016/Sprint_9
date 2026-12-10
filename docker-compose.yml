@@ -1,0 +1,22 @@
+name: sprint9
+services:
+  selenoid:
+    image: aerokube/selenoid:latest-release
+    volumes:
+      - ./config:/etc/selenoid:ro
+      - ${DOCKER_SOCKET:-/var/run/docker.sock}:/var/run/docker.sock
+    environment:
+      DOCKER_API_VERSION: "1.44"
+    command: ["-conf", "/etc/selenoid/browsers.json", "-container-network", "sprint9", "-limit", "1"]
+    networks: [selenoid]
+  test:
+    build: .
+    depends_on: [selenoid]
+    environment:
+      SELENOID_URL: http://selenoid:4444/wd/hub
+    volumes:
+      - ./allure-report:/app/allure-report
+    networks: [selenoid]
+networks:
+  selenoid:
+    name: sprint9
